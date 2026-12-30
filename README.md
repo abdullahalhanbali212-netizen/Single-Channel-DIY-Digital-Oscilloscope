@@ -1,7 +1,6 @@
 # Single-Channel-DIY-Digital-Oscilloscope
 Hey guys! Sophomore EE student. This is my first project where I document my progress on GitHub
-##PROJECT DETAILS AND GOALS
-Single-channel digital oscilloscope built using an Arduino Uno R3. It samples low-voltage analog signals and displays their waveform over time.
+I'll be building a Single-channel digital oscilloscope built using an Arduino Uno R3. It samples low-voltage analog signals and displays their waveform over time.
 ## Goals
 - Learn how analog-to-digital conversion works
 - Display electrical waveforms
